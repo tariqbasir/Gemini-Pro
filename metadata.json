@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Studio Pro",
+  "description": "A high-performance multimodal workspace for creative AI workflows, integrating grounded research, neural image generation, and advanced text synthesis in a unified glassmorphic interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
